@@ -38,7 +38,8 @@ I've started preliminary work on my future project in the area of "self-sensing 
 
 <br>
 
-To continue reading about this project go [here](https://github.com/aeonSolutions/aeonlabs-open-science-Smart-Asphalt-Roads-Project/wiki).
+More information soon.
+
 
 <br>
 
