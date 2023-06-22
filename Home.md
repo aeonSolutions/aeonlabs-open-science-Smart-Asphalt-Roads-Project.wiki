@@ -22,9 +22,17 @@
 
 # Smart Asphalt Roads Project
 
-Self-sensing asphalt embedded with carbon fibers has emerged as a groundbreaking technology for smart roads, offering enhanced safety and improved infrastructure monitoring. By incorporating conductive carbon fibers into the asphalt mix, this innovative material can detect and measure critical parameters such as strain, temperature, and moisture levels. These self-sensing capabilities enable real-time monitoring of road conditions, including the detection of cracks, potholes, and other structural defects, allowing for proactive maintenance and timely repairs. Such advancements in road infrastructure align with the concept of intelligent transportation systems and contribute to creating safer and more sustainable transportation networks. This technology has been explored in various studies, including research by Li et al. (2018) and Wang et al. (2020), showcasing its potential for revolutionizing road infrastructure management.( _see footnote (1)_ )
+Self-sensing asphalt embedded with carbon fibers has emerged as a groundbreaking technology for smart roads, offering enhanced safety and improved infrastructure monitoring. By incorporating conductive carbon fibers into the asphalt mix, this innovative material can detect and measure critical parameters such as strain, temperature, and moisture levels. These self-sensing capabilities enable real-time monitoring of road conditions, including the detection of cracks, potholes, and other structural defects, allowing for proactive maintenance and timely repairs. Such advancements in road infrastructure align with the concept of intelligent transportation systems and contribute to creating safer and more sustainable transportation networks. This technology has been explored in various studies, including research by Li et al. (2018) and Wang et al. (2020), showcasing its potential for revolutionizing road infrastructure management. ( _see footnote (1)_ )
 
 <br>
+
+## The Problem
+Nowadays driving speed on roads and highways is limited to both vehicle technologies and also road drivability conditions. Legally in Europe is not allowed to drive above 120 km/h. One of the reasons for that is the inability of a human driver to drive safely above 120km/h in the event of unknown damage to the road. For instance, avoid a pothole at high speeds.
+
+<br>
+
+## The idea
+To increase driving speeds on highways the asphalt surface of the road can be engineered to have self-sensing capabilities, namely surface temperature, moisture content, and electric conductivity/resistivity, and relay wirelessly that information in real-time to a passing vehicle. Such road conditions information allows further automation of autonomous driving by allowing onboard computation of autonomous driving to include the real-time data of the road. For instance, reduce speed autonomously when cracks are found. Avoid a pothole.  And even break to a halt when required driving conditions and safety are not net. 
 
 ## Preliminary tests
 
