@@ -32,7 +32,9 @@ Nowadays driving speed on roads and highways is limited to both vehicle technolo
 <br>
 
 ## The idea
-To increase driving speeds on highways the asphalt surface of the road can be engineered to have self-sensing capabilities, namely surface temperature, moisture content, and electric conductivity/resistivity, and relay wirelessly that information in real-time to a passing vehicle. Such road conditions information allows further automation of autonomous driving by allowing onboard computation of autonomous driving to include the real-time data of the road. For instance, reduce speed autonomously when cracks are found. Avoid a pothole.  And even break to a halt when required driving conditions and safety are not net. 
+To increase driving speeds on highways the asphalt surface of the road can be engineered to have self-sensing capabilities, namely surface temperature, moisture content, and electric conductivity/resistivity, and relay wirelessly that information in real-time to a passing vehicle. Such road conditions information allows further automation of autonomous driving by allowing onboard computation of autonomous driving to include the real-time data transmitted wirelessly from the road itself. For instance, reduce speed autonomously when cracks are found. Avoid a pothole.  And even break to a halt when required driving conditions and safety are not net. 
+
+<br>
 
 ## Preliminary tests
 
