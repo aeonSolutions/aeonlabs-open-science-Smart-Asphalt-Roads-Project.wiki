@@ -47,7 +47,7 @@ More information soon.
 
 The experimental data is hosted at the University of Harvard's data repository, dataverse. More info about it can be found [here](http://www.dataverse.org).
 
-| <img src="https://github.com/aeonSolutions/Open-Scientific-Research/blob/main/media/dataverse_r_project.png" width="250"> | soon. |
+| <img src="https://github.com/aeonSolutions/Open-Scientific-Research/blob/main/media/dataverse_r_project.png" width="250"> | [https://dataverse.harvard.edu/dataverse/SmartAsphaltRoadsProject](https://dataverse.harvard.edu/dataverse/SmartAsphaltRoadsProject) |
 |-------------|:------|
 
 
