@@ -22,6 +22,12 @@
 
 # Smart Asphalt Roads Project
 
+Self-sensing asphalt embedded with carbon fibers has emerged as a groundbreaking technology for smart roads, offering enhanced safety and improved infrastructure monitoring. By incorporating conductive carbon fibers into the asphalt mix, this innovative material can detect and measure critical parameters such as strain, temperature, and moisture levels. These self-sensing capabilities enable real-time monitoring of road conditions, including the detection of cracks, potholes, and other structural defects, allowing for proactive maintenance and timely repairs. Such advancements in road infrastructure align with the concept of intelligent transportation systems and contribute to creating safer and more sustainable transportation networks. This technology has been explored in various studies, including research by Li et al. (2018) and Wang et al. (2020), showcasing its potential for revolutionizing road infrastructure management.( _see footnote (1)_ )
+
+<br>
+
+## Preliminary tests
+
 I've started preliminary work on my future project in the area of "self-sensing asphalt" for smart roads and highways. The very first task is to understand embedded wireless radio transmission into the surface of the asphalt road itself. 
 
 <br>
@@ -54,15 +60,23 @@ The experimental data is hosted at the University of Harvard's data repository, 
 <br>
 <br>
 
-**Get a Notification on every PCB update**
+## Configure and Setup a Data Repository
+ 
+- [How to Manage large files on Github](https://github.com/aeonSolutions/aeonlabs-open-science-rammed_earth_project/wiki/How-to-Manage-Large-Files-on-Github)
 
-| [<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/mailing-list_orig.png" alt="" width="80">](https://www.tindie.com/stores/aeonlabs/) | You can fill in your [email here (Google form)](https://docs.google.com/forms/d/e/1FAIpQLScErMgQYRdA-umvCjvTPPrCO7Lg1QYowTxb7vfa8cTfrcPEAA/viewform?usp=pp_url) and I'll send a reminder when a new PCB prototype is made available here or a new revision for an existing PCB. Stay tuned! |
-|-------------|------|
+<br>
+<br>
 
-**Suport**
+**Footnotes**
 
-If you like this project please consider supporting it. Links at the top, bottom and right side pane. Thank you.
+(1) Automatically generated text with human corrections and adaptations 
 
-<br />
-<br />
+<br>
 
+## References
+Li, J., He, Y., Huang, Y., & Wang, K. (2018). Carbon fiber asphalt mixture for self-sensing applications. Construction and Building Materials, 190, 1157-1164.
+
+Wang, W., Wu, S., & Li, B. (2020). Investigation on Self-Sensing Asphalt Mixture with Carbon Fiber for Road Damage Monitoring. Sensors, 20(1), 75.
+
+<br>
+<br>
